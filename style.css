@@ -1,0 +1,85 @@
+body {
+font-family: arial;
+background-color: darkseagreen;
+}
+
+.title { color: #00008B;
+    font-size: 100 px;
+    text-align: center;
+}
+
+.menu { background-color: burlywood;
+    height: 200 px;
+}
+
+
+.content1 { background-color: cadetblue;
+    height: 1000 px;
+}
+.info { font-style: italic;
+    font-size: 40;
+    color: #00008B;
+}
+
+.content2 { background-color: gray;
+    height: 600 px;
+}
+
+.content3 { background-color: rgb(0, 182, 91);
+    height: 500 px;
+}
+
+div {
+    border: 2px solid #00008B;
+}
+.card { color: black;
+ background-color: aquamarine;
+  max-width: 300px;
+  margin: auto;
+  text-align: center;
+  font-family: arial;
+}
+.it {font-size: 60 px;
+    text-align: center
+}
+.ti {font-size: 60 px;
+    text-align: center
+}
+.iti {font-size: 60 px;
+    text-align: center
+}
+
+.spl {display: block; margin: 0 auto;
+}
+
+.p {
+  color: grey;
+  font-size: 22px;
+}
+
+.card button { color: blue;
+}
+.footer { background-color: lightgreen; }
+
+
+
+a:link{ color: black;
+}
+a:visited { color: #00008B;
+}
+a:active { color: brown;
+}
+
+button { width: 250 px;
+         height: 60 px;
+         background-color: rgb(198, 170, 224);
+         color: #00008B;
+         transition: 1s;   }
+
+button:hover {transition: 1s;
+background-color: rebeccapurple;
+border-radius: 10px;
+width: 100px;
+height: 60px;
+cursor: pointer;
+}
